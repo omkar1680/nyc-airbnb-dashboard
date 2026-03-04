@@ -1,0 +1,5 @@
+.env
+venv/
+listings.csv.gz
+__pycache__/
+*.pyc

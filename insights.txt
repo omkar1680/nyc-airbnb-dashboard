@@ -1,0 +1,14 @@
+**Three key business insights:**
+
+1. The top 10 neighborhoods by occupancy rate have significantly higher rates (up to 60.4% in Little Neck) compared to the average occupancy rate of 12.7%, indicating a strong demand for specific areas.
+2. Entire home/apartments and private rooms have similar occupancy rates (12.8%), while shared rooms have a slightly lower rate (11.9%).
+3. Superhosts have a substantially higher occupancy rate (37.73%) and average review score (4.86) compared to non-Superhosts (6.88% and 4.74%), highlighting the importance of hosting quality.
+
+**Two surprising or counterintuitive findings:**
+
+1. Hotel rooms have a surprisingly low occupancy rate (3.6%), which may indicate that Airbnb users in NYC prefer alternative accommodation types.
+2. The difference in occupancy rates between instant bookable and non-instant bookable listings is relatively small (15.7% vs 11.9%), which may suggest that instant booking is not a major factor in driving occupancy.
+
+**One actionable recommendation:**
+
+To maximize occupancy, hosts should consider becoming Superhosts, as they have a 37.73% occupancy rate, significantly higher than the average. This can be achieved by maintaining a high review score (4.86) and providing excellent hosting services, which can lead to increased visibility and bookings.
