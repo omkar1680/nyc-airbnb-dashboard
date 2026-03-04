@@ -4,9 +4,11 @@ import plotly.express as px
 from groq import Groq
 from dotenv import load_dotenv
 
+import os
 load_dotenv()
 
-client = Groq()
+groq_key = os.environ.get("GROQ_API_KEY") or st.secrets.get("GROQ_API_KEY")
+client = Groq(api_key=groq_key)
 
 # ── PAGE CONFIG ───────────────────────────────────────────
 st.set_page_config(

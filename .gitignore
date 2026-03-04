@@ -3,3 +3,4 @@ venv/
 listings.csv.gz
 __pycache__/
 *.pyc
+.streamlit/secrets.toml
